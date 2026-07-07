@@ -86,7 +86,12 @@ export function useGamePlay() {
   };
 
   const checkPlacement = (material: PuzzleMaterial, row: number, col: number): boolean => {
-    if (!currentLevel.value) return false;
+    if (!currentLevel.value) {
+      console.log('[checkPlacement] currentLevel is null - returning false');
+      return false;
+    }
+    
+    console.log('[checkPlacement] Checking placement at row:', row, 'col:', col, 'material:', material.name);
     
     for (let r = 0; r < material.rows; r++) {
       for (let c = 0; c < material.cols; c++) {
@@ -95,18 +100,24 @@ export function useGamePlay() {
         
         if (targetRow < 0 || targetRow >= operationGrid.value.length ||
             targetCol < 0 || targetCol >= operationGrid.value[0].length) {
+          console.log('[checkPlacement] Cell out of bounds:', targetRow, targetCol, '- returning false');
           return false;
         }
 
         const materialType = material.grid[r][c];
         const existingType = operationGrid.value[targetRow][targetCol];
         
-        if (typesConflict(materialType, existingType)) {
+        const conflict = typesConflict(materialType, existingType);
+        console.log('[checkPlacement] Cell (', r, ',', c, ') → target (', targetRow, ',', targetCol, '): materialType=', materialType, 'existingType=', existingType, 'conflict=', conflict);
+        
+        if (conflict) {
+          console.log('[checkPlacement] Conflict detected! - returning false');
           return false;
         }
       }
     }
     
+    console.log('[checkPlacement] All cells passed - returning true');
     return true;
   };
 

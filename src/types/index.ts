@@ -27,12 +27,12 @@ export function cycleVoxelType(current: VoxelType): VoxelType {
 export const CONFLICTING_TYPES: Record<VoxelType, VoxelType[]> = {
   'empty': [],
   'full': ['diagonal-left-top', 'diagonal-left-bottom', 'diagonal-right-top', 'diagonal-right-bottom', 'diagonal-both-top', 'diagonal-both-bottom'],
-  'diagonal-left-top': ['full', 'diagonal-right-top', 'diagonal-both-bottom'],
-  'diagonal-left-bottom': ['full', 'diagonal-right-bottom', 'diagonal-both-top'],
-  'diagonal-right-top': ['full', 'diagonal-left-top', 'diagonal-both-bottom'],
-  'diagonal-right-bottom': ['full', 'diagonal-left-bottom', 'diagonal-both-top'],
-  'diagonal-both-top': ['full', 'diagonal-left-bottom', 'diagonal-right-bottom', 'diagonal-both-bottom'],
-  'diagonal-both-bottom': ['full', 'diagonal-left-top', 'diagonal-right-top', 'diagonal-both-top']
+  'diagonal-left-top': ['full', 'diagonal-left-top', 'diagonal-right-top', 'diagonal-right-bottom', 'diagonal-both-top', 'diagonal-both-bottom'],
+  'diagonal-left-bottom': ['full', 'diagonal-left-bottom', 'diagonal-right-bottom', 'diagonal-right-top', 'diagonal-both-top', 'diagonal-both-bottom'],
+  'diagonal-right-top': ['full', 'diagonal-right-top', 'diagonal-left-top', 'diagonal-left-bottom', 'diagonal-both-top', 'diagonal-both-bottom'],
+  'diagonal-right-bottom': ['full', 'diagonal-right-bottom', 'diagonal-left-bottom', 'diagonal-left-top', 'diagonal-both-top', 'diagonal-both-bottom'],
+  'diagonal-both-top': ['full', 'diagonal-both-top', 'diagonal-left-bottom', 'diagonal-right-bottom', 'diagonal-both-bottom'],
+  'diagonal-both-bottom': ['full', 'diagonal-both-bottom', 'diagonal-left-top', 'diagonal-right-top', 'diagonal-both-top']
 };
 
 export function typesConflict(type1: VoxelType, type2: VoxelType): boolean {
