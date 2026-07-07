@@ -49,10 +49,10 @@ function rotateVoxel(voxel: VoxelType): VoxelType {
   const rotationMap: Record<VoxelType, VoxelType> = {
     'empty': 'empty',
     'full': 'full',
-    'diagonal-left-top': 'diagonal-right-top',
-    'diagonal-left-bottom': 'diagonal-right-bottom',
-    'diagonal-right-top': 'diagonal-left-bottom',
-    'diagonal-right-bottom': 'diagonal-left-top',
+    'diagonal-left-top': 'diagonal-right-bottom',
+    'diagonal-left-bottom': 'diagonal-right-top',
+    'diagonal-right-top': 'diagonal-left-top',
+    'diagonal-right-bottom': 'diagonal-left-bottom',
     'diagonal-both-top': 'diagonal-both-bottom',
     'diagonal-both-bottom': 'diagonal-both-top'
   };

@@ -79,6 +79,7 @@
               <MaterialArea
                 :materials="currentMaterials"
                 :selected-material="selectedMaterial"
+                :selected-rotation="selectedRotation"
                 :remaining-counts="remainingMaterials"
                 @select="selectMaterial"
               />

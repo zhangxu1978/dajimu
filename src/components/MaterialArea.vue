@@ -60,18 +60,68 @@
       <p>暂无素材</p>
     </div>
     <div v-if="selectedMaterial" class="selection-info">
-      <p>已选择: {{ selectedMaterial.name }}</p>
-      <p>右键旋转素材</p>
+      <div class="selection-info-left">
+        <p>已选择: {{ selectedMaterial.name }}</p>
+        <p>旋转角度: {{ selectedRotation }}°</p>
+        <p>右键旋转素材</p>
+      </div>
+      <div class="rotation-preview">
+        <div class="preview-label">旋转后预览</div>
+        <svg :width="(rotatedMaterial?.cols || 0) * cellSize" :height="(rotatedMaterial?.rows || 0) * cellSize" class="material-svg">
+          <g v-for="(row, rowIndex) in rotatedMaterial?.grid" :key="rowIndex">
+            <g v-for="(cell, colIndex) in row" :key="colIndex">
+              <rect
+                :x="colIndex * cellSize"
+                :y="rowIndex * cellSize"
+                :width="cellSize"
+                :height="cellSize"
+                class="grid-cell"
+              />
+              <g :transform="`translate(${colIndex * cellSize}, ${rowIndex * cellSize})`">
+                <rect
+                  v-if="cell === 'full'"
+                  :width="cellSize"
+                  :height="cellSize"
+                  class="voxel-full"
+                />
+                <path
+                  v-else-if="cell === 'diagonal-left-top'"
+                  :d="`M0,0 L${cellSize},${cellSize} L${cellSize},0 Z`"
+                  class="voxel-diagonal voxel-diagonal-left-top"
+                />
+                <path
+                  v-else-if="cell === 'diagonal-left-bottom'"
+                  :d="`M0,0 L${cellSize},${cellSize} L0,${cellSize} Z`"
+                  class="voxel-diagonal voxel-diagonal-left-bottom"
+                />
+                <path
+                  v-else-if="cell === 'diagonal-right-top'"
+                  :d="`M${cellSize},0 L0,${cellSize} L0,0 Z`"
+                  class="voxel-diagonal voxel-diagonal-right-top"
+                />
+                <path
+                  v-else-if="cell === 'diagonal-right-bottom'"
+                  :d="`M${cellSize},0 L0,${cellSize} L${cellSize},${cellSize} Z`"
+                  class="voxel-diagonal voxel-diagonal-right-bottom"
+                />
+              </g>
+            </g>
+          </g>
+        </svg>
+      </div>
     </div>
   </div>
 </template>
 
 <script setup lang="ts">
+import { computed } from 'vue';
 import type { PuzzleMaterial } from '@/types';
+import { rotateMaterial } from '@/tools/rotateMaterial';
 
-defineProps<{
+const props = defineProps<{
   materials: PuzzleMaterial[];
   selectedMaterial: PuzzleMaterial | null;
+  selectedRotation: number;
   remainingCounts: Record<string, number>;
 }>();
 
@@ -80,6 +130,24 @@ defineEmits<{
 }>();
 
 const cellSize = 30;
+
+const rotatedMaterial = computed(() => {
+  if (!props.selectedMaterial || props.selectedRotation === 0) {
+    return props.selectedMaterial;
+  }
+  
+  const rotationCount = props.selectedRotation / 90;
+  let material = props.selectedMaterial;
+  
+  for (let i = 0; i < rotationCount; i++) {
+    const result = rotateMaterial({ material, degrees: 90 });
+    if (result.success && result.rotatedMaterial) {
+      material = result.rotatedMaterial;
+    }
+  }
+  
+  return material;
+});
 </script>
 
 <style scoped>
@@ -195,11 +263,30 @@ const cellSize = 30;
   padding: 8px;
   background: #e6f7ff;
   border-radius: 4px;
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.selection-info-left {
+  flex: 1;
 }
 
 .selection-info p {
   margin: 4px 0;
   font-size: 13px;
   color: #333;
+}
+
+.rotation-preview {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.preview-label {
+  font-size: 12px;
+  color: #666;
+  margin-bottom: 4px;
 }
 </style>
