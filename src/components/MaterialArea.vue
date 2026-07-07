@@ -9,7 +9,10 @@
         :class="{ selected: selectedMaterial?.id === material.id }"
         @click="$emit('select', material)"
       >
-        <div class="material-name">{{ material.name }}</div>
+        <div class="material-header">
+          <div class="material-name">{{ material.name }}</div>
+          <button v-if="canDelete" class="delete-material-btn" @click.stop="$emit('delete', material)">×</button>
+        </div>
         <svg :width="material.cols * cellSize" :height="material.rows * cellSize" class="material-svg">
           <g v-for="(row, rowIndex) in material.grid" :key="rowIndex">
             <g v-for="(cell, colIndex) in row" :key="colIndex">
@@ -123,10 +126,12 @@ const props = defineProps<{
   selectedMaterial: PuzzleMaterial | null;
   selectedRotation: number;
   remainingCounts: Record<string, number>;
+  canDelete?: boolean;
 }>();
 
 defineEmits<{
   (e: 'select', material: PuzzleMaterial): void;
+  (e: 'delete', material: PuzzleMaterial): void;
 }>();
 
 const cellSize = 30;
@@ -192,11 +197,32 @@ const rotatedMaterial = computed(() => {
   background: #e6f7ff;
 }
 
+.material-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
 .material-name {
   font-size: 14px;
   font-weight: bold;
   color: #333;
   margin-bottom: 4px;
+}
+
+.delete-material-btn {
+  padding: 2px 6px;
+  border: none;
+  border-radius: 4px;
+  font-size: 16px;
+  cursor: pointer;
+  background: #f56c6c;
+  color: #fff;
+  line-height: 1;
+}
+
+.delete-material-btn:hover {
+  background: #f78989;
 }
 
 .material-svg {

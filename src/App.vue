@@ -81,7 +81,9 @@
                 :selected-material="selectedMaterial"
                 :selected-rotation="selectedRotation"
                 :remaining-counts="remainingMaterials"
+                :can-delete="!currentLevel"
                 @select="selectMaterial"
+                @delete="handleMaterialDelete"
               />
             </div>
 
@@ -127,7 +129,7 @@ import { definePuzzleMaterial } from '@/tools/definePuzzleMaterial';
 import { combineMaterials } from '@/tools/combineMaterials';
 import { rotateMaterial } from '@/tools/rotateMaterial';
 import { saveLevel } from '@/tools/saveLevel';
-import { saveMaterial, getMaterials } from '@/tools/saveMaterial';
+import { saveMaterial, getMaterials, deleteMaterial } from '@/tools/saveMaterial';
 import { getLogs, downloadLogs, clearLogs } from '@/utils/logger';
 import type { PuzzleMaterial, Level, VoxelType } from '@/types';
 
@@ -170,6 +172,16 @@ const currentMaterials = computed(() => {
 const handleMaterialCreate = (material: PuzzleMaterial) => {
   customMaterials.value.push(material);
   saveMaterial(material);
+};
+
+const handleMaterialDelete = (material: PuzzleMaterial) => {
+  if (confirm(`确定要删除素材 "${material.name}" 吗？`)) {
+    customMaterials.value = customMaterials.value.filter(m => m.id !== material.id);
+    deleteMaterial(material.id);
+    if (selectedMaterial.value?.id === material.id) {
+      selectedMaterial.value = null;
+    }
+  }
 };
 
 const selectLevel = (level: Level) => {

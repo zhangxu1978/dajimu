@@ -126,23 +126,23 @@ const gridCols = computed(() => props.targetGrid[0]?.length || 0);
 }
 
 .voxel-diagonal-left-top {
-  fill: #67c23a;
-  stroke: #409eff;
+  fill: #4a90d9;
+  stroke: #2d6bc7;
 }
 
 .voxel-diagonal-left-bottom {
-  fill: #e6a23c;
-  stroke: #409eff;
+  fill: #4a90d9;
+  stroke: #2d6bc7;
 }
 
 .voxel-diagonal-right-top {
-  fill: #f56c6c;
-  stroke: #409eff;
+  fill: #4a90d9;
+  stroke: #2d6bc7;
 }
 
 .voxel-diagonal-right-bottom {
-  fill: #909399;
-  stroke: #409eff;
+  fill: #4a90d9;
+  stroke: #2d6bc7;
 }
 
 .empty-state {

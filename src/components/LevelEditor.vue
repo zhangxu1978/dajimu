@@ -78,9 +78,55 @@
 
       <div class="grid-panel">
         <div class="selection-info" v-if="selectedMaterial">
-          <p>已选择: {{ selectedMaterial.name }}</p>
-          <p>旋转角度: {{ selectedRotation }}°</p>
-          <p>右键旋转素材</p>
+          <div class="selection-info-left">
+            <p>已选择: {{ selectedMaterial.name }}</p>
+            <p>旋转角度: {{ selectedRotation }}°</p>
+            <p>右键旋转素材</p>
+          </div>
+          <div class="rotation-preview">
+            <div class="preview-label">旋转后预览</div>
+            <svg :width="(rotatedMaterial?.cols || 0) * cellSize" :height="(rotatedMaterial?.rows || 0) * cellSize" class="material-svg">
+              <g v-for="(row, rowIndex) in rotatedMaterial?.grid" :key="rowIndex">
+                <g v-for="(cell, colIndex) in row" :key="colIndex">
+                  <rect
+                    :x="colIndex * cellSize"
+                    :y="rowIndex * cellSize"
+                    :width="cellSize"
+                    :height="cellSize"
+                    class="grid-cell"
+                  />
+                  <g :transform="`translate(${colIndex * cellSize}, ${rowIndex * cellSize})`">
+                    <rect
+                      v-if="cell === 'full'"
+                      :width="cellSize"
+                      :height="cellSize"
+                      class="voxel-full"
+                    />
+                    <path
+                      v-else-if="cell === 'diagonal-left-top'"
+                      :d="`M0,0 L${cellSize},${cellSize} L${cellSize},0 Z`"
+                      class="voxel-diagonal voxel-diagonal-left-top"
+                    />
+                    <path
+                      v-else-if="cell === 'diagonal-left-bottom'"
+                      :d="`M0,0 L${cellSize},${cellSize} L0,${cellSize} Z`"
+                      class="voxel-diagonal voxel-diagonal-left-bottom"
+                    />
+                    <path
+                      v-else-if="cell === 'diagonal-right-top'"
+                      :d="`M${cellSize},0 L0,${cellSize} L0,0 Z`"
+                      class="voxel-diagonal voxel-diagonal-right-top"
+                    />
+                    <path
+                      v-else-if="cell === 'diagonal-right-bottom'"
+                      :d="`M${cellSize},0 L0,${cellSize} L${cellSize},${cellSize} Z`"
+                      class="voxel-diagonal voxel-diagonal-right-bottom"
+                    />
+                  </g>
+                </g>
+              </g>
+            </svg>
+          </div>
         </div>
         
         <div v-if="editorGrid.length > 0" class="grid-container">
@@ -193,6 +239,24 @@ const materials = ref<PuzzleMaterial[]>(getMaterials());
 
 const cellSize = 24;
 const gridCellSize = 40;
+
+const rotatedMaterial = computed(() => {
+  if (!selectedMaterial.value || selectedRotation.value === 0) {
+    return selectedMaterial.value;
+  }
+  
+  const rotationCount = selectedRotation.value / 90;
+  let material = selectedMaterial.value;
+  
+  for (let i = 0; i < rotationCount; i++) {
+    const result = rotateMaterial({ material, degrees: 90 });
+    if (result.success && result.rotatedMaterial) {
+      material = result.rotatedMaterial;
+    }
+  }
+  
+  return material;
+});
 
 const canSave = computed(() => {
   return levelName.value.trim() && placedMaterials.value.length > 0;
@@ -542,12 +606,31 @@ initGrid();
   padding: 8px;
   background: #e6f7ff;
   border-radius: 4px;
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.selection-info-left {
+  flex: 1;
 }
 
 .selection-info p {
   margin: 4px 0;
   font-size: 13px;
   color: #333;
+}
+
+.rotation-preview {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.preview-label {
+  font-size: 12px;
+  color: #666;
+  margin-bottom: 4px;
 }
 
 .grid-container {
