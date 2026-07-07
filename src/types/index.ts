@@ -31,8 +31,8 @@ export const CONFLICTING_TYPES: Record<VoxelType, VoxelType[]> = {
   'diagonal-left-bottom': ['full', 'diagonal-right-bottom', 'diagonal-both-top'],
   'diagonal-right-top': ['full', 'diagonal-left-top', 'diagonal-both-bottom'],
   'diagonal-right-bottom': ['full', 'diagonal-left-bottom', 'diagonal-both-top'],
-  'diagonal-both-top': ['full', 'diagonal-left-top', 'diagonal-right-top', 'diagonal-both-bottom'],
-  'diagonal-both-bottom': ['full', 'diagonal-left-bottom', 'diagonal-right-bottom', 'diagonal-both-top']
+  'diagonal-both-top': ['full', 'diagonal-left-bottom', 'diagonal-right-bottom', 'diagonal-both-bottom'],
+  'diagonal-both-bottom': ['full', 'diagonal-left-top', 'diagonal-right-top', 'diagonal-both-top']
 };
 
 export function typesConflict(type1: VoxelType, type2: VoxelType): boolean {
@@ -61,14 +61,9 @@ export function mergeTypes(existing: VoxelType, newType: VoxelType): VoxelType {
     return 'full';
   }
   
-  if ((existing === 'diagonal-left-top' && newType === 'diagonal-right-top') ||
-      (existing === 'diagonal-right-top' && newType === 'diagonal-left-top')) {
-    return 'diagonal-both-top';
-  }
-  
-  if ((existing === 'diagonal-left-bottom' && newType === 'diagonal-right-bottom') ||
-      (existing === 'diagonal-right-bottom' && newType === 'diagonal-left-bottom')) {
-    return 'diagonal-both-bottom';
+  if ((existing === 'diagonal-both-top' && newType === 'diagonal-both-bottom') ||
+      (existing === 'diagonal-both-bottom' && newType === 'diagonal-both-top')) {
+    return 'full';
   }
   
   if (existing === 'diagonal-both-top' && newType === 'diagonal-left-bottom') {
