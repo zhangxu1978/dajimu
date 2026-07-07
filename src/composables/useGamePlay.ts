@@ -159,25 +159,61 @@ export function useGamePlay() {
     }
   };
 
-  const checkCompletion = (): boolean => {
-    if (!currentLevel.value) return false;
-    
-    const target = currentLevel.value.targetGrid;
-    const operation = operationGrid.value;
-    
-    if (target.length !== operation.length) return false;
-    
-    for (let i = 0; i < target.length; i++) {
-      if (target[i].length !== operation[i].length) return false;
-      for (let j = 0; j < target[i].length; j++) {
-        if (target[i][j] !== operation[i][j]) {
-          return false;
-        }
+  const extractShape = (grid: VoxelType[][]): VoxelType[][] => {
+  let minRow = grid.length;
+  let maxRow = -1;
+  let minCol = grid[0]?.length || 0;
+  let maxCol = -1;
+  
+  for (let r = 0; r < grid.length; r++) {
+    for (let c = 0; c < grid[r].length; c++) {
+      if (grid[r][c] !== 'empty') {
+        minRow = Math.min(minRow, r);
+        maxRow = Math.max(maxRow, r);
+        minCol = Math.min(minCol, c);
+        maxCol = Math.max(maxCol, c);
       }
     }
-    
-    return true;
-  };
+  }
+  
+  if (maxRow < 0 || maxCol < 0) {
+    return [];
+  }
+  
+  const shape: VoxelType[][] = [];
+  for (let r = minRow; r <= maxRow; r++) {
+    const row: VoxelType[] = [];
+    for (let c = minCol; c <= maxCol; c++) {
+      row.push(grid[r][c]);
+    }
+    shape.push(row);
+  }
+  
+  return shape;
+};
+
+const checkCompletion = (): boolean => {
+  if (!currentLevel.value) return false;
+  
+  const target = currentLevel.value.targetGrid;
+  const operation = operationGrid.value;
+  
+  const targetShape = extractShape(target);
+  const operationShape = extractShape(operation);
+  
+  if (targetShape.length !== operationShape.length) return false;
+  
+  for (let i = 0; i < targetShape.length; i++) {
+    if (targetShape[i].length !== operationShape[i].length) return false;
+    for (let j = 0; j < targetShape[i].length; j++) {
+      if (targetShape[i][j] !== operationShape[i][j]) {
+        return false;
+      }
+    }
+  }
+  
+  return true;
+};
 
   const submitPuzzle = () => {
     const isComplete = checkCompletion();
