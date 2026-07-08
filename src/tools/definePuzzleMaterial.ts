@@ -15,7 +15,7 @@ export function definePuzzleMaterial(args: {
   cols: number;
   grid: number[][];
 }): { success: boolean; material?: PuzzleMaterial; error?: string } {
-  if (!args.name || !args.rows || !args.cols || !args.grid) {
+  if (args.name === undefined || args.rows === undefined || args.cols === undefined || !args.grid) {
     return { success: false, error: '缺少必要参数' };
   }
 

@@ -6,6 +6,18 @@ const TOOLS = [
   {
     type: 'function',
     function: {
+      name: 'getMaterials',
+      description: '获取所有已创建的拼图素材列表，包含素材ID、名称、行数、列数和网格数据',
+      parameters: {
+        type: 'object',
+        properties: {},
+        required: []
+      }
+    }
+  },
+  {
+    type: 'function',
+    function: {
       name: 'definePuzzleMaterial',
       description: '定义一个新的拼图素材。网格值为0(空),1(满格),2(左对角线上部),3(左对角线下部),4(右对角线上部),5(右对角线下部)',
       parameters: {
@@ -74,15 +86,18 @@ const SYSTEM_PROMPT = `你是一个拼图游戏关卡设计师。你可以使用
 工具列表：
 ${TOOLS.map(t => `- ${t.function.name}: ${t.function.description}`).join('\n')}
 
-请按照以下格式调用工具：
-<tool_call>
-{
-  "name": "工具名称",
-  "arguments": { ... }
-}
-</tool_call>
+关卡创建流程：
+1. 使用 getMaterials 查看现有素材（可选）
+2. 使用 definePuzzleMaterial 创建新素材（如果需要）
+3. 使用 combineMaterials 组合素材生成关卡（必须使用素材ID）
+4. 使用 saveLevel 保存关卡（可选）
 
-当用户要求你生成关卡时，请使用工具来完成。完成后用自然语言总结给用户。`;
+重要提示：
+- definePuzzleMaterial 创建素材后会返回素材ID，请记住这个ID用于后续组合
+- combineMaterials 需要使用素材ID来指定要组合的素材
+- 素材名称和素材ID是不同的，组合时必须使用ID
+
+当用户要求你生成关卡时，请使用工具来完成完整流程。完成后用自然语言总结给用户。`;
 
 export class AIAgent {
   private messages: AIMessage[] = [];
@@ -197,25 +212,53 @@ export class AIAgent {
     return null;
   }
 
-  private parseToolCallsFromResponse(toolCalls: unknown): { name: string; arguments: Record<string, unknown> }[] | undefined {
+  private parseToolCallsFromResponse(toolCalls: unknown): { id?: string; name: string; arguments: Record<string, unknown> }[] | undefined {
     if (!toolCalls || !Array.isArray(toolCalls)) {
+      console.debug('[parseToolCallsFromResponse] No tool calls or not an array:', toolCalls);
       return undefined;
     }
 
-    return toolCalls.map((tc: unknown) => {
+    console.debug('[parseToolCallsFromResponse] Raw tool calls:', JSON.stringify(toolCalls, null, 2));
+
+    return toolCalls.map((tc: unknown, index: number) => {
       const call = tc as Record<string, unknown>;
+      let id = '';
+      let name = '';
+      let args: Record<string, unknown> = {};
+
       if (call.function) {
         const func = call.function as Record<string, unknown>;
-        return {
-          name: String(func.name || ''),
-          arguments: (func.arguments as Record<string, unknown>) || {}
-        };
+        id = String(call.id || '');
+        name = String(func.name || '');
+        const rawArgs = func.arguments;
+        args = this.parseArguments(rawArgs);
+      } else {
+        id = String(call.id || '');
+        name = String(call.name || '');
+        const rawArgs = call.arguments;
+        args = this.parseArguments(rawArgs);
       }
-      return {
-        name: String(call.name || ''),
-        arguments: (call.arguments as Record<string, unknown>) || {}
-      };
+
+      console.debug(`[parseToolCallsFromResponse] Tool call ${index}: id="${id}", name="${name}", arguments keys:`, Object.keys(args));
+      return { id: id || undefined, name, arguments: args };
     });
+  }
+
+  private parseArguments(rawArgs: unknown): Record<string, unknown> {
+    if (!rawArgs) {
+      return {};
+    }
+    if (typeof rawArgs === 'string') {
+      try {
+        console.debug('[parseArguments] Parsing string:', rawArgs);
+        const parsed = JSON.parse(rawArgs);
+        return parsed as Record<string, unknown>;
+      } catch (error) {
+        console.error('[parseArguments] Failed to parse JSON string:', rawArgs, error);
+        return {};
+      }
+    }
+    return rawArgs as Record<string, unknown>;
   }
 
   private getProxyUrl(apiUrl: string): string {
@@ -252,6 +295,25 @@ export class AIAgent {
 
   getMessages(): AIMessage[] {
     return this.messages;
+  }
+
+  addToolResult(toolId: string, toolName: string, result: { success: boolean; data?: unknown; error?: string }): void {
+    const text = result.success 
+      ? JSON.stringify({ success: true, data: result.data })
+      : JSON.stringify({ success: false, error: result.error });
+    
+    this.messages.push({
+      role: 'user',
+      content: [
+        {
+          type: 'tool_result',
+          tool_use_id: toolId,
+          text
+        }
+      ]
+    });
+    
+    console.debug('[addToolResult] Added tool result for:', toolName, 'id:', toolId, 'success:', result.success);
   }
 
   clearHistory(): void {

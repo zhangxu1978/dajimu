@@ -119,6 +119,7 @@ export interface Level {
 }
 
 export interface AIToolCall {
+  id?: string;
   name: string;
   arguments: Record<string, unknown>;
 }
@@ -129,8 +130,8 @@ export interface AIResponse {
 }
 
 export interface AIMessage {
-  role: 'user' | 'assistant' | 'system';
-  content: string;
+  role: 'user' | 'assistant' | 'system' | 'tool';
+  content: string | Array<{ type: string; tool_use_id?: string; text?: string }>;
   toolCalls?: AIToolCall[];
 }
 

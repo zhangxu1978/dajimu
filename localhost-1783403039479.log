@@ -1,984 +1,332 @@
-VM1067:1 控制台数据已被清除
-undefined
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-top","diagonal-left-bottom"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 0 0 - materialType: diagonal-left-top existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 0 1 - materialType: diagonal-left-bottom existingType: empty
+client:495 [vite] connecting...
+client:618 [vite] connected.
+index.ts-25725e10.js:11393 自动拉取配置
+index.ts:40 [typesConflict] One is empty: diagonal-right-bottom empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-right-top empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-right-bottom empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-right-top empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-right-bottom empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-right-top empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-right-bottom empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-right-top empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-right-bottom empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-right-bottom empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-right-top empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-right-bottom empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-right-top empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-right-bottom empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-right-top empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-right-bottom empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-right-top empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-right-bottom empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-right-bottom empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-right-top empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-right-bottom empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-right-top empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-right-bottom empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-right-top empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-right-bottom empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-right-top empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-right-bottom empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-right-bottom empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-right-top empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-right-bottom empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-right-top empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-right-bottom empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-right-top empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-right-bottom empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-right-top empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-right-bottom empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-right-bottom empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-right-top empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-right-bottom empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-right-top empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-right-bottom empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-right-top empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-right-bottom empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-right-top empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-right-bottom empty - returning false
 index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-top","diagonal-left-bottom"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 0 1 - materialType: diagonal-left-top existingType: empty
 index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 0 2 - materialType: diagonal-left-bottom existingType: empty
 index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-top","diagonal-left-bottom"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 0 2 - materialType: diagonal-left-top existingType: empty
 index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 0 3 - materialType: diagonal-left-bottom existingType: empty
 index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-top","diagonal-left-bottom"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 0 3 - materialType: diagonal-left-top existingType: empty
 index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 0 4 - materialType: diagonal-left-bottom existingType: empty
 index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-top","diagonal-left-bottom"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 0 4 - materialType: diagonal-left-top existingType: empty
 index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
-LevelEditor.vue:305 [canPlaceAt] Out of bounds at 0 5
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-top","diagonal-left-bottom"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 1 0 - materialType: diagonal-left-top existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 1 1 - materialType: diagonal-left-bottom existingType: empty
 index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-top","diagonal-left-bottom"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 1 1 - materialType: diagonal-left-top existingType: empty
 index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 1 2 - materialType: diagonal-left-bottom existingType: empty
 index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-top","diagonal-left-bottom"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 1 2 - materialType: diagonal-left-top existingType: empty
 index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 1 3 - materialType: diagonal-left-bottom existingType: empty
 index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-top","diagonal-left-bottom"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 1 3 - materialType: diagonal-left-top existingType: empty
 index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 1 4 - materialType: diagonal-left-bottom existingType: empty
 index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-top","diagonal-left-bottom"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 1 4 - materialType: diagonal-left-top existingType: empty
 index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
-LevelEditor.vue:305 [canPlaceAt] Out of bounds at 1 5
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-top","diagonal-left-bottom"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 2 0 - materialType: diagonal-left-top existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 2 1 - materialType: diagonal-left-bottom existingType: empty
 index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-top","diagonal-left-bottom"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 2 1 - materialType: diagonal-left-top existingType: empty
 index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 2 2 - materialType: diagonal-left-bottom existingType: empty
 index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-top","diagonal-left-bottom"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 2 2 - materialType: diagonal-left-top existingType: empty
 index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 2 3 - materialType: diagonal-left-bottom existingType: empty
 index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-top","diagonal-left-bottom"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 2 3 - materialType: diagonal-left-top existingType: empty
 index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 2 4 - materialType: diagonal-left-bottom existingType: empty
 index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-top","diagonal-left-bottom"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 2 4 - materialType: diagonal-left-top existingType: empty
 index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
-LevelEditor.vue:305 [canPlaceAt] Out of bounds at 2 5
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-top","diagonal-left-bottom"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 3 0 - materialType: diagonal-left-top existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 3 1 - materialType: diagonal-left-bottom existingType: empty
 index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-top","diagonal-left-bottom"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 3 1 - materialType: diagonal-left-top existingType: empty
 index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 3 2 - materialType: diagonal-left-bottom existingType: empty
 index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-top","diagonal-left-bottom"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 3 2 - materialType: diagonal-left-top existingType: empty
 index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 3 3 - materialType: diagonal-left-bottom existingType: empty
 index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-top","diagonal-left-bottom"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 3 3 - materialType: diagonal-left-top existingType: empty
 index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 3 4 - materialType: diagonal-left-bottom existingType: empty
 index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-top","diagonal-left-bottom"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 3 4 - materialType: diagonal-left-top existingType: empty
 index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
-LevelEditor.vue:305 [canPlaceAt] Out of bounds at 3 5
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-top","diagonal-left-bottom"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 4 0 - materialType: diagonal-left-top existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 4 1 - materialType: diagonal-left-bottom existingType: empty
 index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-top","diagonal-left-bottom"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 4 1 - materialType: diagonal-left-top existingType: empty
 index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 4 2 - materialType: diagonal-left-bottom existingType: empty
 index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-top","diagonal-left-bottom"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 4 2 - materialType: diagonal-left-top existingType: empty
 index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 4 3 - materialType: diagonal-left-bottom existingType: empty
 index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-top","diagonal-left-bottom"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 4 3 - materialType: diagonal-left-top existingType: empty
 index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 4 4 - materialType: diagonal-left-bottom existingType: empty
 index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-top","diagonal-left-bottom"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 4 4 - materialType: diagonal-left-top existingType: empty
 index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
-LevelEditor.vue:305 [canPlaceAt] Out of bounds at 4 5
-LevelEditor.vue:240 [placeMaterial] Selected material: 菱形
-LevelEditor.vue:241 [placeMaterial] Rotation: 0
-LevelEditor.vue:242 [placeMaterial] Target position: 0 1
-LevelEditor.vue:243 [placeMaterial] Material grid: [["diagonal-left-top","diagonal-left-bottom"]]
-LevelEditor.vue:244 [placeMaterial] Editor grid before: [["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-top","diagonal-left-bottom"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 0 1 - materialType: diagonal-left-top existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 0 2 - materialType: diagonal-left-bottom existingType: empty
 index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:251 [placeMaterial] Can place, proceeding...
-LevelEditor.vue:262 [placeMaterial] Cell 0 1 - existing: empty new: diagonal-left-top merged: diagonal-left-top
-LevelEditor.vue:262 [placeMaterial] Cell 0 2 - existing: empty new: diagonal-left-bottom merged: diagonal-left-bottom
-LevelEditor.vue:268 [placeMaterial] Editor grid after: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-top","diagonal-left-bottom"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 0 0 - materialType: diagonal-left-top existingType: empty
+index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
+useGamePlay.ts:94 [checkPlacement] Checking placement at row: 0 col: 1 material: 菱形（反）
+index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
+useGamePlay.ts:111 [checkPlacement] Cell ( 0 , 0 ) → target ( 0 , 1 ): materialType= diagonal-left-bottom existingType= empty conflict= false
 index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 0 1 - materialType: diagonal-left-bottom existingType: diagonal-left-top
+useGamePlay.ts:111 [checkPlacement] Cell ( 1 , 0 ) → target ( 1 , 1 ): materialType= diagonal-left-top existingType= empty conflict= false
+useGamePlay.ts:120 [checkPlacement] All cells passed - returning true
+index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
+index.ts:45 [typesConflict] Checking: diagonal-left-bottom vs diagonal-left-bottom - conflict1: true conflict2: true - result: true
+index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
 index.ts:45 [typesConflict] Checking: diagonal-left-bottom vs diagonal-left-top - conflict1: false conflict2: false - result: false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-top","diagonal-left-bottom"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 0 1 - materialType: diagonal-left-top existingType: diagonal-left-top
-index.ts:45 [typesConflict] Checking: diagonal-left-top vs diagonal-left-top - conflict1: false conflict2: false - result: false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 0 2 - materialType: diagonal-left-bottom existingType: diagonal-left-bottom
-index.ts:45 [typesConflict] Checking: diagonal-left-bottom vs diagonal-left-bottom - conflict1: false conflict2: false - result: false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-top","diagonal-left-bottom"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 0 2 - materialType: diagonal-left-top existingType: diagonal-left-bottom
+index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
+useGamePlay.ts:94 [checkPlacement] Checking placement at row: 1 col: 1 material: 菱形（反）
+index.ts:45 [typesConflict] Checking: diagonal-left-bottom vs diagonal-left-top - conflict1: false conflict2: false - result: false
+useGamePlay.ts:111 [checkPlacement] Cell ( 0 , 0 ) → target ( 1 , 1 ): materialType= diagonal-left-bottom existingType= diagonal-left-top conflict= false
+index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
+useGamePlay.ts:111 [checkPlacement] Cell ( 1 , 0 ) → target ( 2 , 1 ): materialType= diagonal-left-top existingType= empty conflict= false
+useGamePlay.ts:120 [checkPlacement] All cells passed - returning true
+index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
+index.ts:45 [typesConflict] Checking: diagonal-left-bottom vs diagonal-left-bottom - conflict1: true conflict2: true - result: true
+index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
+index.ts:45 [typesConflict] Checking: diagonal-left-bottom vs full - conflict1: true conflict2: true - result: true
+index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
+index.ts:45 [typesConflict] Checking: diagonal-left-bottom vs diagonal-left-top - conflict1: false conflict2: false - result: false
+index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
 index.ts:45 [typesConflict] Checking: diagonal-left-top vs diagonal-left-bottom - conflict1: false conflict2: false - result: false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 0 3 - materialType: diagonal-left-bottom existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-top","diagonal-left-bottom"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 0 3 - materialType: diagonal-left-top existingType: empty
 index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 0 4 - materialType: diagonal-left-bottom existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-top","diagonal-left-bottom"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 0 4 - materialType: diagonal-left-top existingType: empty
 index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
-LevelEditor.vue:305 [canPlaceAt] Out of bounds at 0 5
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-top","diagonal-left-bottom"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 1 0 - materialType: diagonal-left-top existingType: empty
 index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 1 1 - materialType: diagonal-left-bottom existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-top","diagonal-left-bottom"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 1 1 - materialType: diagonal-left-top existingType: empty
 index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 1 2 - materialType: diagonal-left-bottom existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-top","diagonal-left-bottom"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 1 2 - materialType: diagonal-left-top existingType: empty
+index.ts:45 [typesConflict] Checking: diagonal-left-top vs full - conflict1: true conflict2: true - result: true
 index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 1 3 - materialType: diagonal-left-bottom existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-top","diagonal-left-bottom"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 1 3 - materialType: diagonal-left-top existingType: empty
 index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 1 4 - materialType: diagonal-left-bottom existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-top","diagonal-left-bottom"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 1 4 - materialType: diagonal-left-top existingType: empty
 index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
-LevelEditor.vue:305 [canPlaceAt] Out of bounds at 1 5
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-top","diagonal-left-bottom"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 2 0 - materialType: diagonal-left-top existingType: empty
 index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 2 1 - materialType: diagonal-left-bottom existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-top","diagonal-left-bottom"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 2 1 - materialType: diagonal-left-top existingType: empty
+index.ts:45 [typesConflict] Checking: diagonal-left-top vs diagonal-left-top - conflict1: true conflict2: true - result: true
 index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 2 2 - materialType: diagonal-left-bottom existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-top","diagonal-left-bottom"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 2 2 - materialType: diagonal-left-top existingType: empty
 index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 2 3 - materialType: diagonal-left-bottom existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-top","diagonal-left-bottom"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 2 3 - materialType: diagonal-left-top existingType: empty
 index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 2 4 - materialType: diagonal-left-bottom existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-top","diagonal-left-bottom"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 2 4 - materialType: diagonal-left-top existingType: empty
 index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
-LevelEditor.vue:305 [canPlaceAt] Out of bounds at 2 5
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-top","diagonal-left-bottom"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 3 0 - materialType: diagonal-left-top existingType: empty
 index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 3 1 - materialType: diagonal-left-bottom existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-top","diagonal-left-bottom"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 3 1 - materialType: diagonal-left-top existingType: empty
 index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 3 2 - materialType: diagonal-left-bottom existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-top","diagonal-left-bottom"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 3 2 - materialType: diagonal-left-top existingType: empty
 index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 3 3 - materialType: diagonal-left-bottom existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-top","diagonal-left-bottom"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 3 3 - materialType: diagonal-left-top existingType: empty
 index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 3 4 - materialType: diagonal-left-bottom existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-top","diagonal-left-bottom"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 3 4 - materialType: diagonal-left-top existingType: empty
 index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
-LevelEditor.vue:305 [canPlaceAt] Out of bounds at 3 5
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-top","diagonal-left-bottom"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 4 0 - materialType: diagonal-left-top existingType: empty
 index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 4 1 - materialType: diagonal-left-bottom existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-top","diagonal-left-bottom"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 4 1 - materialType: diagonal-left-top existingType: empty
 index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 4 2 - materialType: diagonal-left-bottom existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-top","diagonal-left-bottom"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 4 2 - materialType: diagonal-left-top existingType: empty
 index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 4 3 - materialType: diagonal-left-bottom existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-top","diagonal-left-bottom"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 4 3 - materialType: diagonal-left-top existingType: empty
 index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 4 4 - materialType: diagonal-left-bottom existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-top","diagonal-left-bottom"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 4 4 - materialType: diagonal-left-top existingType: empty
+useGamePlay.ts:94 [checkPlacement] Checking placement at row: 0 col: 1 material: 三角
+index.ts:45 [typesConflict] Checking: diagonal-left-top vs diagonal-left-bottom - conflict1: false conflict2: false - result: false
+useGamePlay.ts:111 [checkPlacement] Cell ( 0 , 0 ) → target ( 0 , 1 ): materialType= diagonal-left-top existingType= diagonal-left-bottom conflict= false
+useGamePlay.ts:120 [checkPlacement] All cells passed - returning true
 index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
-LevelEditor.vue:305 [canPlaceAt] Out of bounds at 4 5
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形（反）
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-right-bottom","diagonal-right-top"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 0 0 - materialType: diagonal-right-bottom existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-right-bottom empty - returning false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 0 1 - materialType: diagonal-right-top existingType: diagonal-left-top
-index.ts:45 [typesConflict] Checking: diagonal-right-top vs diagonal-left-top - conflict1: true conflict2: true - result: true
-LevelEditor.vue:315 [canPlaceAt] Conflict detected! diagonal-right-top conflicts with diagonal-left-top
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形（反）
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-right-bottom","diagonal-right-top"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 0 1 - materialType: diagonal-right-bottom existingType: diagonal-left-top
-index.ts:45 [typesConflict] Checking: diagonal-right-bottom vs diagonal-left-top - conflict1: false conflict2: false - result: false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 0 2 - materialType: diagonal-right-top existingType: diagonal-left-bottom
-index.ts:45 [typesConflict] Checking: diagonal-right-top vs diagonal-left-bottom - conflict1: false conflict2: false - result: false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形（反）
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-right-bottom","diagonal-right-top"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 0 2 - materialType: diagonal-right-bottom existingType: diagonal-left-bottom
-index.ts:45 [typesConflict] Checking: diagonal-right-bottom vs diagonal-left-bottom - conflict1: true conflict2: true - result: true
-LevelEditor.vue:315 [canPlaceAt] Conflict detected! diagonal-right-bottom conflicts with diagonal-left-bottom
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形（反）
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-right-bottom","diagonal-right-top"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 0 3 - materialType: diagonal-right-bottom existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-right-bottom empty - returning false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 0 4 - materialType: diagonal-right-top existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-right-top empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形（反）
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-right-bottom","diagonal-right-top"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 0 4 - materialType: diagonal-right-bottom existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-right-bottom empty - returning false
-LevelEditor.vue:305 [canPlaceAt] Out of bounds at 0 5
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形（反）
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-right-bottom","diagonal-right-top"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 1 0 - materialType: diagonal-right-bottom existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-right-bottom empty - returning false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 1 1 - materialType: diagonal-right-top existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-right-top empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形（反）
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-right-bottom","diagonal-right-top"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 1 1 - materialType: diagonal-right-bottom existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-right-bottom empty - returning false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 1 2 - materialType: diagonal-right-top existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-right-top empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形（反）
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-right-bottom","diagonal-right-top"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 1 2 - materialType: diagonal-right-bottom existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-right-bottom empty - returning false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 1 3 - materialType: diagonal-right-top existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-right-top empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形（反）
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-right-bottom","diagonal-right-top"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 1 3 - materialType: diagonal-right-bottom existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-right-bottom empty - returning false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 1 4 - materialType: diagonal-right-top existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-right-top empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形（反）
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-right-bottom","diagonal-right-top"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 1 4 - materialType: diagonal-right-bottom existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-right-bottom empty - returning false
-LevelEditor.vue:305 [canPlaceAt] Out of bounds at 1 5
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形（反）
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-right-bottom","diagonal-right-top"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 2 0 - materialType: diagonal-right-bottom existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-right-bottom empty - returning false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 2 1 - materialType: diagonal-right-top existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-right-top empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形（反）
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-right-bottom","diagonal-right-top"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 2 1 - materialType: diagonal-right-bottom existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-right-bottom empty - returning false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 2 2 - materialType: diagonal-right-top existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-right-top empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形（反）
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-right-bottom","diagonal-right-top"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 2 2 - materialType: diagonal-right-bottom existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-right-bottom empty - returning false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 2 3 - materialType: diagonal-right-top existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-right-top empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形（反）
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-right-bottom","diagonal-right-top"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 2 3 - materialType: diagonal-right-bottom existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-right-bottom empty - returning false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 2 4 - materialType: diagonal-right-top existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-right-top empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形（反）
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-right-bottom","diagonal-right-top"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 2 4 - materialType: diagonal-right-bottom existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-right-bottom empty - returning false
-LevelEditor.vue:305 [canPlaceAt] Out of bounds at 2 5
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形（反）
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-right-bottom","diagonal-right-top"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 3 0 - materialType: diagonal-right-bottom existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-right-bottom empty - returning false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 3 1 - materialType: diagonal-right-top existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-right-top empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形（反）
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-right-bottom","diagonal-right-top"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 3 1 - materialType: diagonal-right-bottom existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-right-bottom empty - returning false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 3 2 - materialType: diagonal-right-top existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-right-top empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形（反）
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-right-bottom","diagonal-right-top"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 3 2 - materialType: diagonal-right-bottom existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-right-bottom empty - returning false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 3 3 - materialType: diagonal-right-top existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-right-top empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形（反）
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-right-bottom","diagonal-right-top"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 3 3 - materialType: diagonal-right-bottom existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-right-bottom empty - returning false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 3 4 - materialType: diagonal-right-top existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-right-top empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形（反）
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-right-bottom","diagonal-right-top"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 3 4 - materialType: diagonal-right-bottom existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-right-bottom empty - returning false
-LevelEditor.vue:305 [canPlaceAt] Out of bounds at 3 5
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形（反）
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-right-bottom","diagonal-right-top"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 4 0 - materialType: diagonal-right-bottom existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-right-bottom empty - returning false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 4 1 - materialType: diagonal-right-top existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-right-top empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形（反）
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-right-bottom","diagonal-right-top"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 4 1 - materialType: diagonal-right-bottom existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-right-bottom empty - returning false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 4 2 - materialType: diagonal-right-top existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-right-top empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形（反）
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-right-bottom","diagonal-right-top"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 4 2 - materialType: diagonal-right-bottom existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-right-bottom empty - returning false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 4 3 - materialType: diagonal-right-top existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-right-top empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形（反）
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-right-bottom","diagonal-right-top"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 4 3 - materialType: diagonal-right-bottom existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-right-bottom empty - returning false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 4 4 - materialType: diagonal-right-top existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-right-top empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形（反）
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-right-bottom","diagonal-right-top"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 4 4 - materialType: diagonal-right-bottom existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-right-bottom empty - returning false
-LevelEditor.vue:305 [canPlaceAt] Out of bounds at 4 5
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形（反）
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-bottom"],["diagonal-left-top"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 0 0 - materialType: diagonal-left-bottom existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 1 0 - materialType: diagonal-left-top existingType: empty
+index.ts:45 [typesConflict] Checking: diagonal-left-top vs full - conflict1: true conflict2: true - result: true
 index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形（反）
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-bottom"],["diagonal-left-top"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 0 1 - materialType: diagonal-left-bottom existingType: diagonal-left-top
-index.ts:45 [typesConflict] Checking: diagonal-left-bottom vs diagonal-left-top - conflict1: false conflict2: false - result: false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 1 1 - materialType: diagonal-left-top existingType: empty
 index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形（反）
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-bottom"],["diagonal-left-top"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 0 2 - materialType: diagonal-left-bottom existingType: diagonal-left-bottom
-index.ts:45 [typesConflict] Checking: diagonal-left-bottom vs diagonal-left-bottom - conflict1: false conflict2: false - result: false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 1 2 - materialType: diagonal-left-top existingType: empty
 index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形（反）
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-bottom"],["diagonal-left-top"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 0 3 - materialType: diagonal-left-bottom existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 1 3 - materialType: diagonal-left-top existingType: empty
 index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形（反）
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-bottom"],["diagonal-left-top"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 0 4 - materialType: diagonal-left-bottom existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 1 4 - materialType: diagonal-left-top existingType: empty
+index.ts:45 [typesConflict] Checking: diagonal-left-top vs full - conflict1: true conflict2: true - result: true
 index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形（反）
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-bottom"],["diagonal-left-top"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 1 0 - materialType: diagonal-left-bottom existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 2 0 - materialType: diagonal-left-top existingType: empty
 index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形（反）
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-bottom"],["diagonal-left-top"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 1 1 - materialType: diagonal-left-bottom existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 2 1 - materialType: diagonal-left-top existingType: empty
 index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形（反）
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-bottom"],["diagonal-left-top"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 1 2 - materialType: diagonal-left-bottom existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 2 2 - materialType: diagonal-left-top existingType: empty
 index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形（反）
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-bottom"],["diagonal-left-top"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 1 3 - materialType: diagonal-left-bottom existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 2 3 - materialType: diagonal-left-top existingType: empty
+index.ts:45 [typesConflict] Checking: diagonal-left-top vs diagonal-left-top - conflict1: true conflict2: true - result: true
 index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形（反）
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-bottom"],["diagonal-left-top"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 1 4 - materialType: diagonal-left-bottom existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 2 4 - materialType: diagonal-left-top existingType: empty
 index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形（反）
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-bottom"],["diagonal-left-top"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 2 0 - materialType: diagonal-left-bottom existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 3 0 - materialType: diagonal-left-top existingType: empty
 index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形（反）
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-bottom"],["diagonal-left-top"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 2 1 - materialType: diagonal-left-bottom existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 3 1 - materialType: diagonal-left-top existingType: empty
 index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形（反）
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-bottom"],["diagonal-left-top"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 2 2 - materialType: diagonal-left-bottom existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 3 2 - materialType: diagonal-left-top existingType: empty
 index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形（反）
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-bottom"],["diagonal-left-top"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 2 3 - materialType: diagonal-left-bottom existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 3 3 - materialType: diagonal-left-top existingType: empty
 index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形（反）
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-bottom"],["diagonal-left-top"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 2 4 - materialType: diagonal-left-bottom existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 3 4 - materialType: diagonal-left-top existingType: empty
 index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形（反）
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-bottom"],["diagonal-left-top"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 3 0 - materialType: diagonal-left-bottom existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 4 0 - materialType: diagonal-left-top existingType: empty
 index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形（反）
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-bottom"],["diagonal-left-top"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 3 1 - materialType: diagonal-left-bottom existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 4 1 - materialType: diagonal-left-top existingType: empty
 index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形（反）
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-bottom"],["diagonal-left-top"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 3 2 - materialType: diagonal-left-bottom existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 4 2 - materialType: diagonal-left-top existingType: empty
 index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形（反）
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-bottom"],["diagonal-left-top"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 3 3 - materialType: diagonal-left-bottom existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 4 3 - materialType: diagonal-left-top existingType: empty
 index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形（反）
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-bottom"],["diagonal-left-top"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 3 4 - materialType: diagonal-left-bottom existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 4 4 - materialType: diagonal-left-top existingType: empty
 index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形（反）
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-bottom"],["diagonal-left-top"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 4 0 - materialType: diagonal-left-bottom existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
-LevelEditor.vue:305 [canPlaceAt] Out of bounds at 5 0
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形（反）
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-bottom"],["diagonal-left-top"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 4 1 - materialType: diagonal-left-bottom existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
-LevelEditor.vue:305 [canPlaceAt] Out of bounds at 5 1
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形（反）
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-bottom"],["diagonal-left-top"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 4 2 - materialType: diagonal-left-bottom existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
-LevelEditor.vue:305 [canPlaceAt] Out of bounds at 5 2
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形（反）
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-bottom"],["diagonal-left-top"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 4 3 - materialType: diagonal-left-bottom existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
-LevelEditor.vue:305 [canPlaceAt] Out of bounds at 5 3
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形（反）
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-bottom"],["diagonal-left-top"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 4 4 - materialType: diagonal-left-bottom existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
-LevelEditor.vue:305 [canPlaceAt] Out of bounds at 5 4
-LevelEditor.vue:240 [placeMaterial] Selected material: 菱形（反）
-LevelEditor.vue:241 [placeMaterial] Rotation: 90
-LevelEditor.vue:242 [placeMaterial] Target position: 0 2
-LevelEditor.vue:243 [placeMaterial] Material grid: [["diagonal-left-bottom"],["diagonal-left-top"]]
-LevelEditor.vue:244 [placeMaterial] Editor grid before: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形（反）
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-bottom"],["diagonal-left-top"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 0 2 - materialType: diagonal-left-bottom existingType: diagonal-left-bottom
-index.ts:45 [typesConflict] Checking: diagonal-left-bottom vs diagonal-left-bottom - conflict1: false conflict2: false - result: false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 1 2 - materialType: diagonal-left-top existingType: empty
 index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:251 [placeMaterial] Can place, proceeding...
-LevelEditor.vue:262 [placeMaterial] Cell 0 2 - existing: diagonal-left-bottom new: diagonal-left-bottom merged: diagonal-left-bottom
-LevelEditor.vue:262 [placeMaterial] Cell 1 2 - existing: empty new: diagonal-left-top merged: diagonal-left-top
-LevelEditor.vue:268 [placeMaterial] Editor grid after: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","diagonal-left-top","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形（反）
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-bottom"],["diagonal-left-top"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","diagonal-left-top","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 0 0 - materialType: diagonal-left-bottom existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 1 0 - materialType: diagonal-left-top existingType: empty
 index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形（反）
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-bottom"],["diagonal-left-top"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","diagonal-left-top","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 0 1 - materialType: diagonal-left-bottom existingType: diagonal-left-top
-index.ts:45 [typesConflict] Checking: diagonal-left-bottom vs diagonal-left-top - conflict1: false conflict2: false - result: false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 1 1 - materialType: diagonal-left-top existingType: empty
+index.ts:45 [typesConflict] Checking: diagonal-left-top vs full - conflict1: true conflict2: true - result: true
 index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形（反）
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-bottom"],["diagonal-left-top"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","diagonal-left-top","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 0 2 - materialType: diagonal-left-bottom existingType: diagonal-left-bottom
-index.ts:45 [typesConflict] Checking: diagonal-left-bottom vs diagonal-left-bottom - conflict1: false conflict2: false - result: false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 1 2 - materialType: diagonal-left-top existingType: diagonal-left-top
-index.ts:45 [typesConflict] Checking: diagonal-left-top vs diagonal-left-top - conflict1: false conflict2: false - result: false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形（反）
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-bottom"],["diagonal-left-top"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","diagonal-left-top","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 0 3 - materialType: diagonal-left-bottom existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 1 3 - materialType: diagonal-left-top existingType: empty
 index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形（反）
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-bottom"],["diagonal-left-top"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","diagonal-left-top","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 0 4 - materialType: diagonal-left-bottom existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 1 4 - materialType: diagonal-left-top existingType: empty
 index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形（反）
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-bottom"],["diagonal-left-top"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","diagonal-left-top","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 1 0 - materialType: diagonal-left-bottom existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 2 0 - materialType: diagonal-left-top existingType: empty
 index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形（反）
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-bottom"],["diagonal-left-top"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","diagonal-left-top","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 1 1 - materialType: diagonal-left-bottom existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 2 1 - materialType: diagonal-left-top existingType: empty
+index.ts:45 [typesConflict] Checking: diagonal-left-top vs full - conflict1: true conflict2: true - result: true
 index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形（反）
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-bottom"],["diagonal-left-top"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","diagonal-left-top","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 1 2 - materialType: diagonal-left-bottom existingType: diagonal-left-top
-index.ts:45 [typesConflict] Checking: diagonal-left-bottom vs diagonal-left-top - conflict1: false conflict2: false - result: false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 2 2 - materialType: diagonal-left-top existingType: empty
 index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形（反）
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-bottom"],["diagonal-left-top"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","diagonal-left-top","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 1 3 - materialType: diagonal-left-bottom existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 2 3 - materialType: diagonal-left-top existingType: empty
 index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形（反）
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-bottom"],["diagonal-left-top"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","diagonal-left-top","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 1 4 - materialType: diagonal-left-bottom existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 2 4 - materialType: diagonal-left-top existingType: empty
 index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形（反）
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-bottom"],["diagonal-left-top"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","diagonal-left-top","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 2 0 - materialType: diagonal-left-bottom existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 3 0 - materialType: diagonal-left-top existingType: empty
+index.ts:45 [typesConflict] Checking: diagonal-left-top vs diagonal-left-top - conflict1: true conflict2: true - result: true
 index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形（反）
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-bottom"],["diagonal-left-top"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","diagonal-left-top","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 2 1 - materialType: diagonal-left-bottom existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 3 1 - materialType: diagonal-left-top existingType: empty
 index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形（反）
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-bottom"],["diagonal-left-top"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","diagonal-left-top","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 2 2 - materialType: diagonal-left-bottom existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 3 2 - materialType: diagonal-left-top existingType: empty
 index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形（反）
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-bottom"],["diagonal-left-top"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","diagonal-left-top","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 2 3 - materialType: diagonal-left-bottom existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 3 3 - materialType: diagonal-left-top existingType: empty
 index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形（反）
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-bottom"],["diagonal-left-top"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","diagonal-left-top","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 2 4 - materialType: diagonal-left-bottom existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 3 4 - materialType: diagonal-left-top existingType: empty
 index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形（反）
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-bottom"],["diagonal-left-top"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","diagonal-left-top","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 3 0 - materialType: diagonal-left-bottom existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 4 0 - materialType: diagonal-left-top existingType: empty
 index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形（反）
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-bottom"],["diagonal-left-top"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","diagonal-left-top","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 3 1 - materialType: diagonal-left-bottom existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 4 1 - materialType: diagonal-left-top existingType: empty
 index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形（反）
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-bottom"],["diagonal-left-top"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","diagonal-left-top","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 3 2 - materialType: diagonal-left-bottom existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 4 2 - materialType: diagonal-left-top existingType: empty
 index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形（反）
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-bottom"],["diagonal-left-top"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","diagonal-left-top","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 3 3 - materialType: diagonal-left-bottom existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 4 3 - materialType: diagonal-left-top existingType: empty
 index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形（反）
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-bottom"],["diagonal-left-top"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","diagonal-left-top","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 3 4 - materialType: diagonal-left-bottom existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
-LevelEditor.vue:312 [canPlaceAt] Checking cell 4 4 - materialType: diagonal-left-top existingType: empty
 index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
-LevelEditor.vue:321 [canPlaceAt] Placement allowed
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形（反）
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-bottom"],["diagonal-left-top"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","diagonal-left-top","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 4 0 - materialType: diagonal-left-bottom existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
-LevelEditor.vue:305 [canPlaceAt] Out of bounds at 5 0
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形（反）
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-bottom"],["diagonal-left-top"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","diagonal-left-top","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 4 1 - materialType: diagonal-left-bottom existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
-LevelEditor.vue:305 [canPlaceAt] Out of bounds at 5 1
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形（反）
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-bottom"],["diagonal-left-top"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","diagonal-left-top","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 4 2 - materialType: diagonal-left-bottom existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
-LevelEditor.vue:305 [canPlaceAt] Out of bounds at 5 2
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形（反）
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-bottom"],["diagonal-left-top"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","diagonal-left-top","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 4 3 - materialType: diagonal-left-bottom existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
-LevelEditor.vue:305 [canPlaceAt] Out of bounds at 5 3
-LevelEditor.vue:294 [canPlaceAt] Material: 菱形（反）
-LevelEditor.vue:295 [canPlaceAt] Material grid: [["diagonal-left-bottom"],["diagonal-left-top"]]
-LevelEditor.vue:296 [canPlaceAt] Editor grid: [["empty","diagonal-left-top","diagonal-left-bottom","empty","empty"],["empty","empty","diagonal-left-top","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"],["empty","empty","empty","empty","empty"]]
-LevelEditor.vue:312 [canPlaceAt] Checking cell 4 4 - materialType: diagonal-left-bottom existingType: empty
-index.ts:40 [typesConflict] One is empty: diagonal-left-bottom empty - returning false
-LevelEditor.vue:305 [canPlaceAt] Out of bounds at 5 4
+index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
+index.ts:45 [typesConflict] Checking: diagonal-left-top vs full - conflict1: true conflict2: true - result: true
+index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
+index.ts:45 [typesConflict] Checking: diagonal-left-top vs full - conflict1: true conflict2: true - result: true
+index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
+index.ts:45 [typesConflict] Checking: diagonal-left-top vs diagonal-left-top - conflict1: true conflict2: true - result: true
+index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
+index.ts:40 [typesConflict] One is empty: diagonal-left-top empty - returning false
+logger.ts:28 [AI SEND] 发送消息到 minimax Object
+aiAgent.ts:130 AI response data: {
+  "id": "069bcd0977b88f2957dd012e428f522f",
+  "choices": [
+    {
+      "finish_reason": "tool_calls",
+      "index": 0,
+      "message": {
+        "content": "<think>\nThe user wants me to design a challenging puzzle level. Let me think about this carefully.\n\nI need to design a puzzle level that is quite difficult. Let me think about what makes a puzzle level difficult:\n1. Larger grid size\n2. More complex pieces\n3. Pieces that need rotation\n4. Tight fitting arrangements\n5. Multiple diagonal pieces that need to interlock\n\nLet me design a challenging level. I'll create several puzzle materials and then combine them.\n\nLet me start by creating some interesting puzzle materials:\n\n1. A complex L-shaped piece with diagonals\n2. A T-shaped piece\n3. A zigzag piece\n4. Plus-shaped piece\n\nActually, let me think about this more strategically. A \"difficult\" level should have:\n- Multiple pieces (4-6+)\n- Various shapes with diagonals\n- Pieces that require rotation to fit\n- A larger playing field\n\nLet me design a 6x6 or 7x7 grid level.\n\nLet me create the materials:\n\n**Material 1: Triangular corner piece**\n```\n1 0 0\n2 1 0\n3 2 1\n```\n3x3 piece with diagonal elements\n\n**Material 2: T-piece with diagonals**\n```\n0 1 0\n4 1 5\n1 1 1\n```\n3x3 T-piece\n\n**Material 3: Zigzag piece**\n```\n1 4 0\n2 1 5\n0 3 1\n```\n\n**Material 4: L-shaped piece**\n```\n1 0\n1 4\n1 2\n1 1\n```\n\n**Material 5: Plus shape**\n```\n0 1 0\n1 1 1\n4 1 5\n```\n\n**Material 6: Complex piece**\n```\n0 1 1\n4 1 0\n1 5 1\n```\n\nLet me design a 7x7 level with these pieces.\n\nActually, let me reconsider. I should think about this more carefully to make a truly difficult level. Let me plan a 8x8 grid with 5-6 interlocking pieces with diagonals.\n\nLet me design a level:\n\n**Material A: Top-left corner (3x3)**\n```\n1 2 0\n1 1 4\n0 5 1\n```\n\n**Material B: Top-right area (3x4)**\n```\n1 1 4\n2 1 1\n0 1 5\n0 0 0\n```\n\n**Material C: Middle piece (4x3)**\n```\n1 1 0\n1 1 4\n2 1 1\n3 1 5\n```\n\n**Material D: Bottom-left (3x3)**\n```\n1 1 4\n1 5 1\n2 1 0\n```\n\n**Material E: Bottom-right (3x3)**\n```\n0 1 1\n5 1 2\n1 1 0\n```\n\nLet me think about how these fit together. For diagonal pieces, the values need to match: 2 must be adjacent to 3, 4 must be adjacent to 5.\n\nLet me redesign more carefully...\n\nActually, let me create a level step by step. I'll make a 7x7 grid and design pieces that fit together.\n\nLet me design piece by piece to make sure they fit:\n\nLevel grid (7x7):\n```\n1 1 1 0 0 1 1\n1 2 1 1 4 1 1\n1 3 1 5 1 1 0\n0 1 1 1 1 4 1\n1 1 4 0 1 5 1\n1 5 1 1 1 1 0\n0 1 1 0 1 1 1\n```\n\nWait, I need to break this into pieces. Let me think about the constraints:\n- For 2 (left diagonal upper) to connect to 3 (left diagonal lower), 2 must be above 3, with 2 on the right and 3 on the left (or 2 below 3 with reversed)\n- Wait, actually 2 is the upper part of a left diagonal (going from top-right to bottom-left, so 2 is the top half on the left side)\n- Hmm, let me re-read: \"2(左对角线上部),3(左对角线下部),4(右对角线上部),5(右对角线下部)\"\n- So 2 and 3 form a left diagonal (going top-left to bottom-right? or top-right to bottom-left?)\n- And 4 and 5 form a right diagonal\n\nLooking at standard puzzle notation, \"左对角线\" (left diagonal) usually goes from top-left to bottom-right (\\), and \"右对角线\" (right diagonal) goes from top-right to bottom-left (/)\n\nSo:\n- 2 is upper part of \\ diagonal (top-left)\n- 3 is lower part of \\ diagonal (bottom-right)\n- 4 is upper part of / diagonal (top-right)\n- 5 is lower part of / diagonal (bottom-left)\n\nFor these to form a complete diagonal:\n- 2 must be at position (r,c) and 3 at position (r+1, c+1) for \\ diagonal\n- 4 must be at position (r,c) and 5 at position (r+1, c-1) for / diagonal\n\nLet me design the level more carefully now.\n\nLet me create a 6x6 grid with several pieces:\n\nFull grid (6x6):\n```\n. 1 1 . . 1\n1 2 1 1 4 1\n1 3 1 5 1 1\n0 1 1 1 1 4\n1 1 4 0 1 5\n1 5 1 1 1 1\n```\n\nHmm, let me reformat. Let me use a clear notation:\n- 0 = empty\n- 1 = full\n- 2 = upper-left of \\ diagonal\n- 3 = lower-right of \\ diagonal\n- 4 = upper-right of / diagonal\n- 5 = lower-left of / diagonal\n\nLet me design a 6x6 grid:\n\n```\nRow 0: 1 1 4 0 1 1\nRow 1: 1 5 1 1 2 1\nRow 2: 0 1 1 4 3 1\nRow 3: 1 1 4 5 1 0\nRow 4: 1 5 1 1 1 1\nRow 5: 0 1 1 0 1 1\n```\n\nHmm, this is getting complex. Let me think of it differently. I'll create 4-5 separate pieces and then arrange them in a level.\n\nLet me design 5 pieces:\n\n**Piece 1 (3x3): \"Diamond corner\"**\n```\n1 1 4\n1 5 1\n2 1 1\n```\n\n**Piece 2 (3x3): \"T-shape\"**\n```\n0 1 0\n1 1 1\n4 1 5\n```\n\n**Piece 3 (3x3): \"Z-shape with diagonals\"**\n```\n1 0 0\n2 1 4\n1 5 1\n```\n\n**Piece 4 (3x3): \"Cross shape\"**\n```\n0 1 0\n1 1 1\n0 1 0\n```\n\n**Piece 5 (3x3): \"Reverse Z\"**\n```\n0 0 1\n4 1 3\n1 5 0\n```\n\nLet me design the level layout on a 6x6 grid:\n\nPlace pieces:\n- Piece 1 at (0,0): occupies (0,0)-(2,2)\n- Piece 2 at (0,3): occupies (0,3)
+logger.ts:28 [AI RECEIVE] 收到AI回复 Object
+logger.ts:28 [AI TOOL_CALL] AI调用工具: definePuzzleMaterial, definePuzzleMaterial, definePuzzleMaterial, definePuzzleMaterial Array(4)
+LevelEditor.vue:344 [canPlaceAt] No material selected
+LevelEditor.vue:344 [canPlaceAt] No material selected
+LevelEditor.vue:344 [canPlaceAt] No material selected
+LevelEditor.vue:344 [canPlaceAt] No material selected
+LevelEditor.vue:344 [canPlaceAt] No material selected
+LevelEditor.vue:344 [canPlaceAt] No material selected
+LevelEditor.vue:344 [canPlaceAt] No material selected
+LevelEditor.vue:344 [canPlaceAt] No material selected
+LevelEditor.vue:344 [canPlaceAt] No material selected
+LevelEditor.vue:344 [canPlaceAt] No material selected
+LevelEditor.vue:344 [canPlaceAt] No material selected
+LevelEditor.vue:344 [canPlaceAt] No material selected
+LevelEditor.vue:344 [canPlaceAt] No material selected
+LevelEditor.vue:344 [canPlaceAt] No material selected
+LevelEditor.vue:344 [canPlaceAt] No material selected
+LevelEditor.vue:344 [canPlaceAt] No material selected
+LevelEditor.vue:344 [canPlaceAt] No material selected
+LevelEditor.vue:344 [canPlaceAt] No material selected
+LevelEditor.vue:344 [canPlaceAt] No material selected
+LevelEditor.vue:344 [canPlaceAt] No material selected
+LevelEditor.vue:344 [canPlaceAt] No material selected
+LevelEditor.vue:344 [canPlaceAt] No material selected
+LevelEditor.vue:344 [canPlaceAt] No material selected
+LevelEditor.vue:344 [canPlaceAt] No material selected
+LevelEditor.vue:344 [canPlaceAt] No material selected

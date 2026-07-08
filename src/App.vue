@@ -12,7 +12,7 @@
 
     <div class="main-content">
       <aside class="ai-panel-wrapper">
-        <AiAgentPanel @tool-call="handleToolCall" />
+        <AiAgentPanel ref="aiAgentPanelRef" @tool-call="handleToolCall" />
       </aside>
 
       <main class="game-area">
@@ -159,6 +159,7 @@ const showEditor = ref(false);
 const showLogs = ref(false);
 const customMaterials = ref<PuzzleMaterial[]>(getMaterials());
 const currentTargetGrid = ref<VoxelType[][]>([]);
+const aiAgentPanelRef = ref<InstanceType<typeof AiAgentPanel> | null>(null);
 
 const logs = computed(() => getLogs());
 
@@ -207,16 +208,30 @@ const saveCurrentLevel = () => {
   }
 };
 
-const handleToolCall = (toolCall: { name: string; arguments: Record<string, unknown> }) => {
+const handleToolCall = (toolCall: { id?: string; name: string; arguments: Record<string, unknown> }) => {
+  console.debug('[handleToolCall] Tool:', toolCall.name, 'ToolID:', toolCall.id, 'Arguments:', JSON.stringify(toolCall.arguments, null, 2));
+  
+  const sendToolResult = (toolName: string, success: boolean, data?: unknown, error?: string) => {
+    aiAgentPanelRef.value?.handleToolResult(toolCall.id || '', toolName, { success, data, error });
+  };
+  
   switch (toolCall.name) {
+    case 'getMaterials': {
+      const materials = getMaterials();
+      console.debug('[getMaterials] Returning:', materials.length, 'materials');
+      sendToolResult('getMaterials', true, materials);
+      break;
+    }
     case 'definePuzzleMaterial': {
       const args = toolCall.arguments as { name: string; rows: number; cols: number; grid: number[][] };
+      console.debug('[definePuzzleMaterial] Args:', { name: args.name, rows: args.rows, cols: args.cols, grid: args.grid });
       const result = definePuzzleMaterial(args);
       if (result.success && result.material) {
         customMaterials.value.push(result.material);
-        alert(`素材 "${result.material.name}" 创建成功`);
+        sendToolResult('definePuzzleMaterial', true, { id: result.material.id, name: result.material.name });
       } else {
-        alert(result.error || '创建素材失败');
+        console.error('[definePuzzleMaterial] Failed:', result.error);
+        sendToolResult('definePuzzleMaterial', false, undefined, result.error);
       }
       break;
     }
@@ -228,9 +243,11 @@ const handleToolCall = (toolCall: { name: string; arguments: Record<string, unkn
         targetGridRows: number;
         targetGridCols: number;
       };
+      console.debug('[combineMaterials] Args:', args);
       const materialObjects = args.materials.map(id => 
         customMaterials.value.find(m => m.id === id || m.name === id)
       ).filter(Boolean) as PuzzleMaterial[];
+      console.debug('[combineMaterials] Found materials:', materialObjects.length);
       
       const result = combineMaterials({
         levelName: args.levelName,
@@ -244,36 +261,42 @@ const handleToolCall = (toolCall: { name: string; arguments: Record<string, unkn
         currentLevel.value = result.level;
         currentTargetGrid.value = result.level.targetGrid;
         initGame(result.level);
-        alert(`关卡 "${result.level.name}" 创建成功`);
+        sendToolResult('combineMaterials', true, { levelName: result.level.name, levelId: result.level.id });
       } else {
-        alert(result.error || '生成关卡失败');
+        console.error('[combineMaterials] Failed:', result.error);
+        sendToolResult('combineMaterials', false, undefined, result.error);
       }
       break;
     }
     case 'rotateMaterial': {
       const args = toolCall.arguments as { materialId: string; degrees: number };
+      console.debug('[rotateMaterial] Args:', args);
       const material = customMaterials.value.find(m => m.id === args.materialId || m.name === args.materialId);
       if (!material) {
-        alert('未找到素材');
+        console.error('[rotateMaterial] Material not found:', args.materialId);
+        sendToolResult('rotateMaterial', false, undefined, '未找到素材');
         break;
       }
       const result = rotateMaterial({ material, degrees: args.degrees });
       if (result.success && result.rotatedMaterial) {
         customMaterials.value.push(result.rotatedMaterial);
-        alert(`素材已旋转 ${args.degrees}°`);
+        sendToolResult('rotateMaterial', true, { id: result.rotatedMaterial.id, name: result.rotatedMaterial.name });
       } else {
-        alert(result.error || '旋转失败');
+        console.error('[rotateMaterial] Failed:', result.error);
+        sendToolResult('rotateMaterial', false, undefined, result.error);
       }
       break;
     }
     case 'saveLevel': {
       const args = toolCall.arguments as { levelName: string };
+      console.debug('[saveLevel] Args:', args);
       if (currentLevel.value) {
         saveLevel({ ...currentLevel.value, name: args.levelName });
         loadLevels();
-        alert(`关卡 "${args.levelName}" 已保存`);
+        sendToolResult('saveLevel', true, { levelName: args.levelName });
       } else {
-        alert('请先生成关卡');
+        console.error('[saveLevel] No current level');
+        sendToolResult('saveLevel', false, undefined, '请先生成关卡');
       }
       break;
     }

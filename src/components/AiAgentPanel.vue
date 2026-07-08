@@ -44,7 +44,7 @@ import { aiAgent } from '@/utils/aiAgent';
 import type { AIMessage } from '@/types';
 
 const emit = defineEmits<{
-  (e: 'toolCall', toolCall: { name: string; arguments: Record<string, unknown> }): void;
+  (e: 'toolCall', toolCall: { id?: string; name: string; arguments: Record<string, unknown> }): void;
 }>();
 
 const isCollapsed = ref(false);
@@ -53,16 +53,17 @@ const inputMessage = ref('');
 const isLoading = ref(false);
 
 const sendMessage = async () => {
-  if (!inputMessage.value.trim() || isLoading.value) return;
+  if (!inputMessage.value.trim() && !isLoading.value) return;
   
   isLoading.value = true;
-  const userMessage = inputMessage.value.trim();
-  inputMessage.value = '';
-  
-  messages.value.push({ role: 'user', content: userMessage });
   
   try {
-    const response = await aiAgent.sendMessage(userMessage);
+    const response = await aiAgent.sendMessage(inputMessage.value.trim() || '');
+    
+    if (inputMessage.value.trim()) {
+      messages.value.push({ role: 'user', content: inputMessage.value.trim() });
+      inputMessage.value = '';
+    }
     
     messages.value.push({
       role: 'assistant',
@@ -70,7 +71,7 @@ const sendMessage = async () => {
       toolCalls: response.toolCalls
     });
     
-    if (response.toolCalls) {
+    if (response.toolCalls && response.toolCalls.length > 0) {
       for (const toolCall of response.toolCalls) {
         emit('toolCall', toolCall);
       }
@@ -80,15 +81,33 @@ const sendMessage = async () => {
     for (const toolCall of parsedCalls) {
       emit('toolCall', toolCall);
     }
+    
+    if (!response.toolCalls || response.toolCalls.length === 0) {
+      isLoading.value = false;
+    }
   } catch (error) {
     messages.value.push({
       role: 'assistant',
       content: '抱歉，发生了错误，请重试。'
     });
-  } finally {
     isLoading.value = false;
   }
 };
+
+const handleToolResult = async (toolId: string, toolName: string, result: { success: boolean; data?: unknown; error?: string }) => {
+  aiAgent.addToolResult(toolId, toolName, result);
+  
+  messages.value.push({
+    role: 'tool',
+    content: result.success 
+      ? `${toolName} 执行成功` 
+      : `${toolName} 执行失败: ${result.error || '未知错误'}`
+  });
+  
+  await sendMessage();
+};
+
+defineExpose({ handleToolResult });
 </script>
 
 <style scoped>
